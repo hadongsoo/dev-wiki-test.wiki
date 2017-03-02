@@ -1,3 +1,11 @@
+### uncategorize
+* NativeScript
+* Electron
+* NW.js
+* JSX
+* RESTful
+* Vue.js
+* PostCSS
 ### idea
 ### frameworks
 ### language

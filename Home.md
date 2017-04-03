@@ -6,6 +6,9 @@
 * RESTful
 * Vue.js
 * PostCSS
+* kotlin
+* gradle
+* nativescript
 
 ### idea
 ### frameworks

@@ -6,9 +6,11 @@
 * RESTful
 * Vue.js
 * PostCSS
-
 * gradle
 * nativescript
+* Progressive Web Apps
+* DevOps
+* Backend
 
 ### idea
 ### frameworks
